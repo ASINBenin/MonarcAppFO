@@ -5272,12 +5272,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ASINBenin/zm-core.git",
-                "reference": "b039bc8bd10ce4973c9e874f930e4224f7678e28"
+                "reference": "85bc0bf2f6a144c58001928cc1de8f364c70f269"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ASINBenin/zm-core/zipball/b039bc8bd10ce4973c9e874f930e4224f7678e28",
-                "reference": "b039bc8bd10ce4973c9e874f930e4224f7678e28",
+                "url": "https://api.github.com/repos/ASINBenin/zm-core/zipball/85bc0bf2f6a144c58001928cc1de8f364c70f269",
+                "reference": "85bc0bf2f6a144c58001928cc1de8f364c70f269",
                 "shasum": ""
             },
             "require": {
@@ -5363,7 +5363,7 @@
             "support": {
                 "source": "https://github.com/ASINBenin/zm-core/tree/dev-dani"
             },
-            "time": "2026-11-22T12:28:47+00:00"
+            "time": "2026-12-07T23:47:27+00:00"
         },
         {
             "name": "monarc/frontoffice",
@@ -5371,12 +5371,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ASINBenin/zm-client.git",
-                "reference": "199fdb1198c6c72f3d717c4d5a8accb322d05d76"
+                "reference": "7ac200f50f28b95dc6bc7f96c751118f77ad9107"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ASINBenin/zm-client/zipball/199fdb1198c6c72f3d717c4d5a8accb322d05d76",
-                "reference": "199fdb1198c6c72f3d717c4d5a8accb322d05d76",
+                "url": "https://api.github.com/repos/ASINBenin/zm-client/zipball/7ac200f50f28b95dc6bc7f96c751118f77ad9107",
+                "reference": "7ac200f50f28b95dc6bc7f96c751118f77ad9107",
                 "shasum": ""
             },
             "require": {
@@ -5465,7 +5465,7 @@
             "support": {
                 "source": "https://github.com/ASINBenin/zm-client/tree/dev-dani"
             },
-            "time": "2026-11-17T20:06:33+00:00"
+            "time": "2026-12-07T01:29:53+00:00"
         },
         {
             "name": "monarc/sign",

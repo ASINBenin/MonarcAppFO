@@ -4,7 +4,8 @@ on: [push, pull_request]
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # MySQL 8.0 : le MySQL 8.4 d'Ubuntu 26.04 refuse une clé étrangère d'une migration de 2018 (AddMeasuresUuid)
+    runs-on: ubuntu-24.04
 
     env:
       MYSQL_HOST_PORT: 3800
