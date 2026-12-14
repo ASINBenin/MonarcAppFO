@@ -1,5 +1,5 @@
 # Commits of the ng modules built into the image (ASINBenin repositories).
 # Do not edit by hand: run scripts/update-modules.sh, then commit this file with composer.lock.
 ng_anr=f7fea9f35d479b93a9732f47237af78aab2e88e9
-ng_client=4a7acd79960d8d72811699e0705c55bdb884d797
+ng_client=301b9023832e8a09efdcbf0e5bd19d33cadb4166
 ng_sign=a284872554b944b8155407104ae248113b86bf42
